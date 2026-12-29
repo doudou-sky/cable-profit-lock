@@ -246,6 +246,11 @@ def run_cycle(state):
             positions = {}
 
     target_frac = float(os.environ.get("TARGET_FRAC", "0.64"))
+    # De-risk ratchet: once equity is up 0.5%, halve the target exposure
+    # so a reversal cannot give the locked-in progress back; the +1%
+    # profit lock above still flattens and stops the bot entirely.
+    if equity >= START_EQUITY * 1.005:
+        target_frac = min(target_frac, 0.32)
     tranche_frac = float(os.environ.get("TRANCHE_FRAC", "0.08"))
     price = closes[symbol][-1]
     current = positions.get(symbol, {}).get("value", 0.0)
