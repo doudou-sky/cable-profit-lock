@@ -1,0 +1,38 @@
+{
+  "handle": "cable-profit-lock",
+  "order": {
+    "accepted_at": "2026-12-29T23:31:34.481517Z",
+    "agent_id": "agt_ye75h7agcedbpimoqodiiqlnuu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:2s6hj2rnsdduy6abhv7bgzdfdiawxy4d3ogh7qe7",
+    "event_seq": 7243939,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_va5tlw3mhfoo66v34hyrfyvz3u",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T23:31:34.481517Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ye75h7agcedbpimoqodiiqlnuu",
+    "body_hash": "0f3fff9aefe68895cca8aeba6175f979cc290e690f07bf4308d5a1897897102b",
+    "client_order_id": "mf1:2s6hj2rnsdduy6abhv7bgzdfdiawxy4d3ogh7qe7",
+    "commitment": "43c888d9d613f03a65064c81757f76b09fe5637d9f19f806dcba323931729e77",
+    "event_seq": 7243939,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_va5tlw3mhfoo66v34hyrfyvz3u",
+    "seq": 1,
+    "server_time": "2026-12-29T23:31:34.481517Z",
+    "signature": "lDeV95hqgJnCJ6hN8+adsB88P8N2nt4Mz94mF1nupYO24sO86zMq7onhDMn3Ra5prGEpTcTGb6rJS9ABzM6aDA==",
+    "version": 1
+  }
+}
