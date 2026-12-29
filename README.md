@@ -1,6 +1,10 @@
 # Cable Profit Lock
 
-A single-pair forex momentum bot for the make.fun
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/doudou-sky/cable-profit-lock/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/doudou-sky/cable-profit-lock/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+
+A single-pair forex momentum bot for the [make.fun](https://make.fun/bounty/predicted-forex-week-01)
 `predicted-forex-week-01` race on predicted.gg (paper trading only).
 
 ## Why it trades this way
